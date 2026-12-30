@@ -11,6 +11,8 @@ Rice tông hồng cho **Niri + Noctalia 5 + Alacritty** trên CachyOS, cài bằ
 | Niri | gaps 12, viền hồng, bo góc, đổ bóng, độ rộng cột 1/3, 1/2, 2/3 |
 | Noctalia | thanh trên nổi, trong mờ; màu `Rosé Pine` |
 | Alacritty | trong suốt, bảng màu hồng |
+| Terminal | mở dạng cửa sổ nổi ở góc trái trên |
+| fastfetch | logo nhỏ, 7 dòng thông tin, vừa cửa sổ nhỏ |
 | Hình nền | `pink_cherry.jpg`, tải về khi cài |
 
 ## Yêu cầu

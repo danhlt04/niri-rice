@@ -1,0 +1,5 @@
+{
+    "logo": { "type": "small", "padding": { "right": 2 } },
+    "display": { "separator": " " },
+    "modules": ["os", "uptime", "wm", "cpu", "gpu", "memory", "battery"]
+}

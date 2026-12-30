@@ -30,3 +30,12 @@ window-rule {
     clip-to-geometry true
     draw-border-with-background false
 }
+
+// Terminal noi, nho o goc trai tren nhu anh mau.
+window-rule {
+    match app-id="^Alacritty$"
+    open-floating true
+    default-column-width { proportion 0.43; }
+    default-window-height { proportion 0.4; }
+    default-floating-position x=24 y=24 relative-to="top-left"
+}

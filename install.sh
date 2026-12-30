@@ -10,6 +10,7 @@ alac_dir="$HOME/.config/alacritty"
 noc_dir="$HOME/.config/noctalia"
 noc_state="$HOME/.local/state/noctalia/settings.toml"
 root="$HOME/rice-saoluu"
+fetch="$HOME/.config/fastfetch/config.jsonc"
 wall="$HOME/Pictures/Wallpapers/pink_cherry.jpg"
 wall_url="https://raw.githubusercontent.com/noclueatthis/niri-noctalia-dotfiles/main/wallpapers/pink_cherry.jpg"
 
@@ -25,6 +26,11 @@ if [ "${1:-}" = "restore" ]; then
     if [ -d "$old/noctalia" ]; then
         cp -r "$old/noctalia/." "$noc_dir/"
         if [ -f "$old/settings.toml" ]; then cp "$old/settings.toml" "$noc_state"; else rm -f "$noc_state"; fi
+    fi
+    if [ -f "$root/fastfetch.goc" ]; then
+        cp "$root/fastfetch.goc" "$fetch"
+    elif cmp -s "$src/fastfetch/config.jsonc" "$fetch"; then
+        rm "$fetch"
     fi
     echo "Da tra ve ban: $old (dang xuat roi dang nhap lai)."
     exit 0
@@ -53,6 +59,13 @@ fi
 
 # ---------- Alacritty ----------
 cp "$src/alacritty/alacritty.toml" "$alac_dir/alacritty.toml"
+
+# ---------- fastfetch ----------
+mkdir -p "$(dirname "$fetch")"
+if [ -f "$fetch" ] && [ ! -f "$root/fastfetch.goc" ] && ! cmp -s "$src/fastfetch/config.jsonc" "$fetch"; then
+    cp "$fetch" "$root/fastfetch.goc"
+fi
+cp "$src/fastfetch/config.jsonc" "$fetch"
 
 # ---------- Noctalia ----------
 cp "$src/noctalia/zz-rice.toml" "$noc_dir/zz-rice.toml"

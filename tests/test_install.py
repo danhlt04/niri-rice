@@ -61,6 +61,20 @@ class InstallTest(unittest.TestCase):
         self.assertEqual(self.alacritty.read_text(), "cu\n")
         self.assertFalse(self.noctalia.exists())
 
+    def test_fastfetch_backup_and_restore(self):
+        fetch = self.home / ".config" / "fastfetch" / "config.jsonc"
+        # khong co cau hinh cu: restore xoa file cua rice
+        self.assertEqual(self.run_install().returncode, 0)
+        self.assertTrue(fetch.exists())
+        self.assertEqual(self.run_install("restore").returncode, 0)
+        self.assertFalse(fetch.exists())
+        # co cau hinh cu: restore tra lai, ke ca sau khi cai 2 lan
+        fetch.write_text("cu\n", newline="\n")
+        for _ in range(2):
+            self.assertEqual(self.run_install().returncode, 0)
+        self.assertEqual(self.run_install("restore").returncode, 0)
+        self.assertEqual(fetch.read_text(), "cu\n")
+
     def test_niri_error_rolls_back(self):
         self.stub("niri", "exit 1")
         self.assertEqual(self.run_install().returncode, 1)

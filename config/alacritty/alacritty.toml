@@ -1,0 +1,35 @@
+[window]
+opacity = 0.75
+padding = { x = 12, y = 12 }
+
+[colors.primary]
+background = "#171213"
+foreground = "#ece0e1"
+
+[colors.cursor]
+cursor = "#ece0e1"
+text   = "#171213"
+
+[colors.selection]
+background = "#514346"
+text       = "#d6c2c5"
+
+[colors.normal]
+black   = "#171213"
+red     = "#ffb4ab"
+green   = "#ffb1c3"
+yellow  = "#e3bdc4"
+blue    = "#edbd92"
+magenta = "#ffb1c3"
+cyan    = "#e3bdc4"
+white   = "#ece0e1"
+
+[colors.bright]
+black   = "#9e8c8f"
+red     = "#ffb4ab"
+green   = "#ffb1c3"
+yellow  = "#e3bdc4"
+blue    = "#edbd92"
+magenta = "#ffb1c3"
+cyan    = "#e3bdc4"
+white   = "#ece0e1"

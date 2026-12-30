@@ -1,0 +1,32 @@
+// Duoc include o cuoi config.kdl nen ghi de cac thiet lap phia truoc.
+layout {
+    gaps 12
+
+    focus-ring {
+        on
+        width 3
+        active-color "#ffb1c3"
+        inactive-color "#514346"
+    }
+
+    shadow {
+        on
+        softness 20
+        spread 3
+        offset x=0 y=4
+        color "#00000070"
+    }
+
+    preset-column-widths {
+        proportion 0.33333
+        proportion 0.5
+        proportion 0.66667
+    }
+    default-column-width { proportion 0.5; }
+}
+
+window-rule {
+    geometry-corner-radius 12
+    clip-to-geometry true
+    draw-border-with-background false
+}

@@ -1,0 +1,27 @@
+[theme]
+mode = "dark"
+source = "builtin"
+builtin = "Rosé Pine"
+
+[bar]
+order = ["rice"]
+
+[bar.rice]
+position = "top"
+margin_edge = 8
+margin_ends = 12
+radius = 12
+background_opacity = 0.4
+capsule = true
+capsule_opacity = 0.3
+start = ["launcher", "clock", "cpu", "ram", "active_window", "media"]
+center = ["workspaces"]
+end = ["tray", "bluetooth", "battery", "volume", "control-center", "session"]
+
+[widget.cpu]
+type = "sysmon"
+stat = "cpu_usage"
+
+[widget.ram]
+type = "sysmon"
+stat = "ram_used"

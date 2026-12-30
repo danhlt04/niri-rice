@@ -20,7 +20,7 @@ Niri (có hỗ trợ `include`), Noctalia 5 (viết theo tài liệu 5.8.0), Ala
 ## Cài đặt
 
 ```bash
-git clone <URL repo này> niri-rice
+git clone https://github.com/danhlt04/niri-rice.git
 cd niri-rice
 bash install.sh
 ```
